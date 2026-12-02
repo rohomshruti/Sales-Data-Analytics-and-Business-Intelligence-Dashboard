@@ -1,0 +1,131 @@
+SALES DATA ANALYTICS - EDA RESULTS
+
+OVERALL BUSINESS PERFORMANCE
+Total Sales: 2297200.86
+Total Profit: 286397.02
+Total Orders: 5009
+Total Customers: 793
+Total Quantity Sold: 37873
+Average Discount: 15.62%
+
+SALES BY CATEGORY
+Category
+Technology         836154.0330
+Furniture          741999.7953
+Office Supplies    719047.0320
+
+PROFIT BY CATEGORY
+Category
+Technology         145454.9481
+Office Supplies    122490.8008
+Furniture           18451.2728
+
+SALES BY REGION
+Region
+West       725457.8245
+East       678781.2400
+Central    501239.8908
+South      391721.9050
+
+PROFIT BY REGION
+Region
+West       108418.4489
+East        91522.7800
+South       46749.4303
+Central     39706.3625
+
+TOP 10 PRODUCTS BY SALES
+Product Name
+Canon imageCLASS 2200 Advanced Copier                                          61599.824
+Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind    27453.384
+Cisco TelePresence System EX90 Videoconferencing Unit                          22638.480
+HON 5400 Series Task Chairs for Big and Tall                                   21870.576
+GBC DocuBind TL300 Electric Binding System                                     19823.479
+GBC Ibimaster 500 Manual ProClick Binding System                               19024.500
+Hewlett Packard LaserJet 3310 Copier                                           18839.686
+HP Designjet T520 Inkjet Large Format Printer - 24" Color                      18374.895
+GBC DocuBind P400 Electric Binding System                                      17965.068
+High Speed Automatic Electric Letter Opener                                    17030.312
+
+TOP 10 CUSTOMERS BY SALES
+Customer Name
+Sean Miller           25043.050
+Tamara Chand          19052.218
+Raymond Buch          15117.339
+Tom Ashbrook          14595.620
+Adrian Barton         14473.571
+Ken Lonsdale          14175.229
+Sanjit Chand          14142.334
+Hunter Lopez          12873.298
+Sanjit Engle          12209.438
+Christopher Conant    12129.072
+
+MONTHLY SALES ANALYSIS
+ Order Year  Order Month       Sales
+       2014            1  14236.8950
+       2014            2   4519.8920
+       2014            3  55691.0090
+       2014            4  28295.3450
+       2014            5  23648.2870
+       2014            6  34595.1276
+       2014            7  33946.3930
+       2014            8  27909.4685
+       2014            9  81777.3508
+       2014           10  31453.3930
+       2014           11  78628.7167
+       2014           12  69545.6205
+       2015            1  18174.0756
+       2015            2  11951.4110
+       2015            3  38726.2520
+       2015            4  34195.2085
+       2015            5  30131.6865
+       2015            6  24797.2920
+       2015            7  28765.3250
+       2015            8  36898.3322
+       2015            9  64595.9180
+       2015           10  31404.9235
+       2015           11  75972.5635
+       2015           12  74919.5212
+       2016            1  18542.4910
+       2016            2  22978.8150
+       2016            3  51715.8750
+       2016            4  38750.0390
+       2016            5  56987.7280
+       2016            6  40344.5340
+       2016            7  39261.9630
+       2016            8  31115.3743
+       2016            9  73410.0249
+       2016           10  59687.7450
+       2016           11  79411.9658
+       2016           12  96999.0430
+       2017            1  43971.3740
+       2017            2  20301.1334
+       2017            3  58872.3528
+       2017            4  36521.5361
+       2017            5  44261.1102
+       2017            6  52981.7257
+       2017            7  45264.4160
+       2017            8  63120.8880
+       2017            9  87866.6520
+       2017           10  77776.9232
+       2017           11 118447.8250
+       2017           12  83829.3188
+
+LOSS-MAKING PRODUCTS
+Product Name
+Cubify CubeX 3D Printer Double Head Print                           -8879.9704
+Lexmark MX611dhe Monochrome Laser Printer                           -4589.9730
+Cubify CubeX 3D Printer Triple Head Print                           -3839.9904
+Chromcraft Bull-Nose Wood Oval Conference Tables & Bases            -2876.1156
+Bush Advantage Collection Racetrack Conference Table                -1934.3976
+GBC DocuBind P400 Electric Binding System                           -1878.1662
+Cisco TelePresence System EX90 Videoconferencing Unit               -1811.0784
+Martin Yale Chadless Opener Electric Letter Opener                  -1299.1836
+Balt Solid Wood Round Tables                                        -1201.0581
+BoxOffice By Design Rectangular and Half-Moon Meeting Room Tables   -1148.4375
+
+SALES BY CUSTOMER SEGMENT
+Segment
+Consumer       1.161401e+06
+Corporate      7.061464e+05
+Home Office    4.296531e+05
